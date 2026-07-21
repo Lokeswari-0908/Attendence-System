@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SVECW Attendance Management System</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+
+    body{
+        background:#f4f7fc;
+        font-family:Arial,sans-serif;
+    }
+
+    .top-header{
+        background:#003366;
+        color:white;
+        padding:20px;
+        display:flex;
+        align-items:center;
+    }
+
+    .logo{
+        width:90px;
+        margin-right:20px;
+    }
+
+    .college-info h2{
+        font-size:28px;
+        font-weight:bold;
+    }
+
+    .custom-navbar{
+        background:white;
+        padding:15px;
+        box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .nav-box{
+        display:flex;
+        justify-content:center;
+        gap:40px;
+    }
+
+    .nav-box a{
+        text-decoration:none;
+        font-size:18px;
+        font-weight:bold;
+        color:#003366;
+        padding:10px 20px;
+        border-radius:8px;
+        transition:0.3s;
+    }
+
+    .nav-box a:hover{
+        background:#003366;
+        color:white;
+    }
+
+    .banner img{
+        width:100%;
+        height:350px;
+        object-fit:cover;
+    }
+
+    .links{
+        text-align:center;
+        padding:20px;
+        background:white;
+    }
+
+    .links a{
+        margin:20px;
+        text-decoration:none;
+        font-size:20px;
+        font-weight:bold;
+    }
+
+    .login-card{
+        background:white;
+        padding:30px;
+        border-radius:15px;
+        box-shadow:0px 4px 15px rgba(0,0,0,0.15);
+        margin-top:20px;
+    }
+
+    .student{
+        border-top:6px solid #0d6efd;
+    }
+
+    .faculty{
+        border-top:6px solid #ffc107;
+    }
+
+    .features{
+        margin-top:50px;
+        margin-bottom:50px;
+    }
+
+    .feature-box{
+        background:white;
+        padding:30px;
+        text-align:center;
+        border-radius:12px;
+        box-shadow:0px 4px 15px rgba(0,0,0,0.15);
+        font-size:22px;
+        font-weight:bold;
+    }
+
+    footer{
+        background:#003366;
+        color:white;
+        text-align:center;
+        padding:15px;
+    }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="top-header">
+
+    <img src="..static/images/logo.png" class="logo">
+
+    <div class="college-info">
+
+        <h2>SHRI VISHNU ENGINEERING COLLEGE FOR WOMEN</h2>
+
+        <p>Vishnupur, Bhimavaram, West Godavari</p>
+
+        <p>Attendance Management System</p>
+
+    </div>
+
+</div>
+
+<nav class="custom-navbar">
+
+    <div class="nav-box">
+
+        <a href="index.html">Home</a>
+
+        <a href="about.html">About</a>
+
+        <a href="contact.html">Contact</a>
+
+    </div>
+
+</nav>
+
+<section class="banner">
+
+<img src="../static/images/campus1.jpg">
+
+</section>
+
+<div class="links">
+
+<a href="#">Register</a>
+
+<a href="https://www.svecw.edu.in">College Website</a>
+
+<a href="terms.html">Terms & Conditions</a>
+
+</div>
+
+<div class="container my-5">
+
+<div class="row">
+
+<div class="col-md-6">
+
+<div class="login-card student">
+
+<h3 class="text-center mb-4">Student Login</h3>
+
+<input type="text"
+placeholder="Roll Number"
+class="form-control mb-3">
+
+<input type="password"
+placeholder="Password"
+class="form-control mb-3">
+
+<a href="student_dashboard.html"
+class="btn btn-primary w-100">
+Login
+</a>
+
+</div>
+
+</div>
+
+<div class="col-md-6">
+
+<div class="login-card faculty">
+
+<h3 class="text-center mb-4">Faculty Login</h3>
+
+<input type="text"
+placeholder="Faculty ID"
+class="form-control mb-3">
+
+<input type="password"
+placeholder="Password"
+class="form-control mb-3">
+
+<a href="faculty_dashboard.html"
+class="btn btn-warning w-100">
+Login
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<footer>
+
+<p>
+© 2026 SVECW Attendance Management System
+</p>
+
+</footer>
+
+</body>
+</html>
